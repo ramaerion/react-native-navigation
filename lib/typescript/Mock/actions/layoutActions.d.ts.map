@@ -1,0 +1,1 @@
+{"version":3,"file":"layoutActions.d.ts","sourceRoot":"","sources":["../../../../src/Mock/actions/layoutActions.ts"],"names":[],"mappings":"AAAA,OAAO,UAAU,MAAM,uBAAuB,CAAC;AAC/C,OAAO,EAAE,YAAY,EAAE,MAAM,qBAAqB,CAAC;AAGnD,eAAO,MAAM,gBAAgB,GAAI,YAAY,UAAU,GAAG,SAAS,EAAE,OAAO,MAAM,SAMjF,CAAC;AAEF,eAAO,MAAM,YAAY,GAAI,UAAU,YAAY,SAGlD,CAAC;AAEF,eAAO,MAAM,aAAa,GAAI,QAAQ,YAAY,SAGjD,CAAC"}

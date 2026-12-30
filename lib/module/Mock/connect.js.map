@@ -1,0 +1,1 @@
+{"version":3,"names":["connect","remxConnect","component"],"sourceRoot":"../../../src","sources":["Mock/connect.ts"],"mappings":";;AAAA,SAASA,OAAO,IAAIC,WAAW,QAAQ,MAAM;AAE7C,OAAO,SAASD,OAAOA,CAAIE,SAAY,EAAK;EAC1C;EACA,OAAOD,WAAW,CAAC,CAAC,CAACC,SAAS,CAAC;AACjC","ignoreList":[]}

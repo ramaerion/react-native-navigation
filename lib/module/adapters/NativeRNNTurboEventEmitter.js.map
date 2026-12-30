@@ -1,0 +1,1 @@
+{"version":3,"names":["TurboModuleRegistry","eventEmitter","get"],"sourceRoot":"../../../src","sources":["adapters/NativeRNNTurboEventEmitter.ts"],"mappings":";;AAAA,SAAsBA,mBAAmB,QAAsB,cAAc;AAO7E,IAAIC,YAAyB;AAC7BA,YAAY,GAAGD,mBAAmB,CAACE,GAAG,CAAO,sBAAsB,CAAC;AAGpE,eAAeD,YAAY","ignoreList":[]}

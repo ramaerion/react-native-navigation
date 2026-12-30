@@ -1,0 +1,1 @@
+{"version":3,"names":["uniqueId","UniqueIdProvider","generate","prefix"],"sourceRoot":"../../../src","sources":["adapters/UniqueIdProvider.ts"],"mappings":";;AAAA,OAAOA,QAAQ,MAAM,iBAAiB;AAEtC,OAAO,MAAMC,gBAAgB,CAAC;EAC5BC,QAAQA,CAACC,MAAe,EAAU;IAChC,OAAOH,QAAQ,CAACG,MAAM,CAAC;EACzB;AACF","ignoreList":[]}

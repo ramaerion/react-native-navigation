@@ -1,0 +1,1 @@
+{"version":3,"names":["NativeEventsReceiver","jest","genMockFromModule"],"sourceRoot":"../../../src","sources":["adapters/NativeEventsReceiver.mock.ts"],"mappings":";;AAAA,OAAO,MAAM;EAAEA;AAAqB,CAAC,GAAGC,IAAI,CAACC,iBAAiB,CAC5D,wBACF,CAA4C","ignoreList":[]}

@@ -1,0 +1,1 @@
+{"version":3,"file":"NavigationComponentProps.d.ts","sourceRoot":"","sources":["../../../src/interfaces/NavigationComponentProps.ts"],"names":[],"mappings":"AAAA;;GAEG;AACH,MAAM,WAAW,wBAAwB;IACvC,WAAW,EAAE,MAAM,CAAC;CACrB;AAED,MAAM,WAAW,eAAe;IAC9B,WAAW,EAAE,MAAM,CAAC;IACpB,aAAa,EAAE,MAAM,CAAC;CACvB"}

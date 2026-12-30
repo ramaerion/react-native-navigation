@@ -1,0 +1,1 @@
+{"version":3,"file":"AppRegistryService.d.ts","sourceRoot":"","sources":["../../../../src/Mock/mocks/AppRegistryService.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,MAAM,cAAc,CAAC;AAEjD,qBAAa,kBAAkB;IAC7B,iBAAiB,CAAC,OAAO,EAAE,MAAM,EAAE,iBAAiB,EAAE,iBAAiB;CACxE"}

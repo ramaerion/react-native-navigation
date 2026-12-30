@@ -1,0 +1,1 @@
+{"version":3,"names":["AppRegistryService","registerComponent","_appKey","_getComponentFunc"],"sourceRoot":"../../../../src","sources":["Mock/mocks/AppRegistryService.ts"],"mappings":";;AAEA,OAAO,MAAMA,kBAAkB,CAAC;EAC9BC,iBAAiBA,CAACC,OAAe,EAAEC,iBAAoC,EAAE,CAAC;AAC5E","ignoreList":[]}

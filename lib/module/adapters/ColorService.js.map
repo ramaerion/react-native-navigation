@@ -1,0 +1,1 @@
+{"version":3,"names":["processColor","ColorService","toNativeColor","inputColor"],"sourceRoot":"../../../src","sources":["adapters/ColorService.ts"],"mappings":";;AAAA,SAASA,YAAY,QAAQ,cAAc;AAE3C,OAAO,MAAMC,YAAY,CAAC;EACxBC,aAAaA,CAACC,UAAkB,EAAE;IAChC,OAAOH,YAAY,CAACG,UAAU,CAAC;EACjC;AACF","ignoreList":[]}

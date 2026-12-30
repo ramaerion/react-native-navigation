@@ -1,0 +1,1 @@
+{"version":3,"file":"BottomTabsNode.d.ts","sourceRoot":"","sources":["../../../../src/Mock/Layouts/BottomTabsNode.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,OAAO,EAAE,MAAM,aAAa,CAAC;AAEtC,OAAO,UAAU,MAAM,cAAc,CAAC;AAEtC,MAAM,CAAC,OAAO,OAAO,cAAe,SAAQ,UAAU;IACpD,aAAa,EAAE,MAAM,CAAC;gBACV,MAAM,EAAE,GAAG,EAAE,UAAU,CAAC,EAAE,UAAU;IAKhD,YAAY,CAAC,QAAQ,EAAE,OAAO;IAkB9B,gBAAgB;CAGjB"}

@@ -1,0 +1,1 @@
+{"version":3,"names":["Image","AssetService","resolveFromRequire","value","resolveAssetSource"],"sourceRoot":"../../../src","sources":["adapters/AssetResolver.ts"],"mappings":";;AAAA,SAASA,KAAK,QAA6B,cAAc;AAEzD,OAAO,MAAMC,YAAY,CAAC;EACxBC,kBAAkBA,CAACC,KAA0B,EAAE;IAC7C,OAAOH,KAAK,CAACI,kBAAkB,CAACD,KAAK,CAAC;EACxC;AACF","ignoreList":[]}

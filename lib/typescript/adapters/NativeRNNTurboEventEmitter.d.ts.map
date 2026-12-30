@@ -1,0 +1,1 @@
+{"version":3,"file":"NativeRNNTurboEventEmitter.d.ts","sourceRoot":"","sources":["../../../src/adapters/NativeRNNTurboEventEmitter.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAuB,YAAY,EAAE,MAAM,cAAc,CAAC;AAE9E,MAAM,WAAW,IAAK,SAAQ,WAAW;IACvC,WAAW,EAAE,CAAC,SAAS,EAAE,MAAM,KAAK,IAAI,CAAC;IACzC,eAAe,EAAE,CAAC,KAAK,EAAE,MAAM,KAAK,IAAI,CAAC;CAC1C;wBAM8B,YAAY;AAA3C,wBAA4C"}
